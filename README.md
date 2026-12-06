@@ -265,6 +265,7 @@ Our core insight behind DMDR is that Reinforcement Learning (RL) and Distributio
 - [SGLang-Diffusion](https://lmsys.org/blog/2025-11-07-sglang-diffusion/) brings SGLang's state-of-the-art performance to accelerate image and video generation for diffusion models, now [supporting](https://github.com/sgl-project/sglang/blob/main/python/sglang/multimodal_gen/runtime/pipelines/zimage_pipeline.py) Z-Image.
 - [Candle](https://github.com/huggingface/candle) is a minimalist machine learning (ML) framework launched by Huggingface for Rust, which now [supports](https://github.com/huggingface/candle/pull/3261) Z-Image.
 - [MeanCache](https://github.com/UnicomAI/MeanCache), a training-free inference acceleration method for Flow Matching models by China Unicom Data Science and Artificial Intelligence Research Institute. Delivers up to **3.7x** speedup for **Z-Image** generation with plug-and-play integration while preserving output quality.
+- [z-image-consumer](https://github.com/4lbi3/z-image-consumer) is an MIT-licensed local runtime for Z-Image-Turbo with configurable RAM and VRAM budgets. Its Exact mode streams BF16 weights from SSD without additional quantization and matched the reference pixels at 1024×1024 with a 2.3 GiB VRAM budget on an RTX 3060 Laptop.
 
 ## 🚀 Star History
 
